@@ -45,3 +45,7 @@ and space.
 |---|---|---|---|---|
 | 1 | Number of Islands (BFS) | LC 200 | Medium | [Q01_NumberOfIslands.java](Q01_NumberOfIslands.java) |
 | 2 | Rotting Oranges (multi-source) | LC 994 | Medium | [Q02_RottingOranges.java](Q02_RottingOranges.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 11. Graph Data Structure and Algorithms](../../DSA-Java-Revision-Guide.md#11-graph-data-structure-and-algorithms)

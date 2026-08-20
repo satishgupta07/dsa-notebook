@@ -36,3 +36,7 @@ families on the same DP table.
 | 1 | 0/1 Knapsack (recursion + DP) | — | Medium | [Q01_ZeroOneKnapsack.java](Q01_ZeroOneKnapsack.java) |
 | 2 | Partition Equal Subset Sum | LC 416 | Medium | [Q02_PartitionEqualSubsetSum.java](Q02_PartitionEqualSubsetSum.java) |
 | 3 | Coin Change (min coins) | LC 322 | Medium | [Q03_CoinChange.java](Q03_CoinChange.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 17. Dynamic Programming](../../DSA-Java-Revision-Guide.md#17-dynamic-programming)

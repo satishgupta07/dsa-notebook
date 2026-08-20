@@ -2,6 +2,14 @@
 
 A personal notebook for practicing Data Structures and Algorithms in Java.
 
+## Reference
+
+[DSA-Java-Revision-Guide.md](DSA-Java-Revision-Guide.md) is a standalone
+21-topic quick-reference guide (theory, pattern-recognition keywords, complexity
+tables, Java method cheat sheets, and pseudocode/Java snippets) for last-minute
+interview revision. Each topic folder's README links back to the relevant
+section under its own `## Reference` heading.
+
 ## Structure
 
 Each topic folder contains a `README.md` (concepts, patterns, templates) and `.java` solution files.

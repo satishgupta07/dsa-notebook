@@ -33,3 +33,7 @@ strictly greater (no duplicates in classic form).
 
 - Inorder traversal & Kth smallest in BST →
   [`22. binary tree/in-order/`](../22.%20binary%20tree/in-order/)
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 7. Tree Data Structure](../../DSA-Java-Revision-Guide.md#7-tree-data-structure) — the guide covers BSTs as part of the Tree chapter (see Advanced Topics), no dedicated BST chapter.

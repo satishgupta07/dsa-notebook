@@ -24,3 +24,7 @@ Beyond the basic O(n²) and O(n log n) comparison sorts that live in
 | 1 | Heap Sort | LC 912 | Medium | [Q01_HeapSort.java](Q01_HeapSort.java) |
 | 2 | Counting Sort | — | Medium | [Q02_CountingSort.java](Q02_CountingSort.java) |
 | 3 | Wiggle Sort | LC 280 | Medium | [Q03_WiggleSort.java](Q03_WiggleSort.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 13. Sorting Algorithms](../../DSA-Java-Revision-Guide.md#13-sorting-algorithms)

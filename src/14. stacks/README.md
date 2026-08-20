@@ -30,3 +30,7 @@ stack.isEmpty();     // check empty
 |---|---|---|---|---|
 | 1 | Valid Parentheses | LC 20 | Easy | [Q01_ValidParentheses.java](Q01_ValidParentheses.java) |
 | 2 | Min Stack | LC 155 | Medium | [Q02_MinStack.java](Q02_MinStack.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 4. Stack Data Structure](../../DSA-Java-Revision-Guide.md#4-stack-data-structure)

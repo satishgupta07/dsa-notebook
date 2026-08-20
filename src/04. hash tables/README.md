@@ -31,3 +31,7 @@ seen.contains(x);
 | 1 | Majority Element (Boyer-Moore) | LC 169 | Easy | [Q01_MajorityElement.java](Q01_MajorityElement.java) |
 | 2 | Contains Duplicate | LC 217 | Easy | [Q02_ContainsDuplicate.java](Q02_ContainsDuplicate.java) |
 | 3 | Group Anagrams | LC 49 | Medium | [Q03_GroupAnagrams.java](Q03_GroupAnagrams.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 6. Hashing and Hash Tables](../../DSA-Java-Revision-Guide.md#6-hashing-and-hash-tables)

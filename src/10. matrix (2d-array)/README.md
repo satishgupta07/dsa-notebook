@@ -35,3 +35,7 @@ for (int[] d : dirs) {
 | 1 | Spiral Matrix | LC 54 | Medium | [Q01_SpiralMatrix.java](Q01_SpiralMatrix.java) |
 | 2 | Transpose Matrix | LC 867 | Easy | [Q02_TransposeMatrix.java](Q02_TransposeMatrix.java) |
 | 3 | Rotate Image (90°) | LC 48 | Medium | [Q03_RotateImage.java](Q03_RotateImage.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 10. Matrix Data Structure and Algorithms](../../DSA-Java-Revision-Guide.md#10-matrix-data-structure-and-algorithms)

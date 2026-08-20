@@ -31,3 +31,7 @@ for (int i = k; i < n; i++) {
 |---|---|---|---|---|
 | 1 | Max Sum Subarray of Size K | — | Easy | [Q01_MaxSumSubarrayK.java](Q01_MaxSumSubarrayK.java) |
 | 2 | Averages of Subarrays of Size K | ~LC 643 | Easy | [Q02_AverageOfSubarrays.java](Q02_AverageOfSubarrays.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 1. Arrays](../../DSA-Java-Revision-Guide.md#1-arrays-in-data-structures-and-algorithms) — see the Sliding Window subsection.

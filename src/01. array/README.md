@@ -24,3 +24,7 @@
 | 6 | Rotate Array | LC 189 | Medium | [Q06_RotateArray.java](Q06_RotateArray.java) |
 | 7 | Sort Colors | LC 75 | Medium | [Q07_SortColors.java](Q07_SortColors.java) |
 | 8 | Leaders in Array | — | Easy | [Q08_LeadersInArray.java](Q08_LeadersInArray.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 1. Arrays](../../DSA-Java-Revision-Guide.md#1-arrays-in-data-structures-and-algorithms)

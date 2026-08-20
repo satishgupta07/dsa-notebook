@@ -48,3 +48,7 @@ return slow; // middle node
 | 1 | Linked List Cycle | LC 141 | Easy | [Q01_LinkedListCycle.java](Q01_LinkedListCycle.java) |
 | 2 | Middle of the Linked List | LC 876 | Easy | [Q02_MiddleOfLinkedList.java](Q02_MiddleOfLinkedList.java) |
 | 3 | Find the Duplicate Number | LC 287 | Medium | [Q03_FindDuplicateNumber.java](Q03_FindDuplicateNumber.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 3. Linked List Data Structure](../../DSA-Java-Revision-Guide.md#3-linked-list-data-structure) — see the Fast & Slow Pointers pattern.

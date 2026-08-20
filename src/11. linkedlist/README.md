@@ -45,3 +45,7 @@ dummy.next = head;
 | — | ListNode (shared) | — | — | [ListNode.java](ListNode.java) |
 | 1 | Merge Two Sorted Lists | LC 21 | Easy | [Q01_MergeTwoSortedLists.java](Q01_MergeTwoSortedLists.java) |
 | 2 | Remove Nth Node From End of List | LC 19 | Medium | [Q02_RemoveNthFromEnd.java](Q02_RemoveNthFromEnd.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 3. Linked List Data Structure](../../DSA-Java-Revision-Guide.md#3-linked-list-data-structure)

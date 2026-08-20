@@ -45,3 +45,7 @@ void backtrack(state, choices) {
 Subsets and Permutations (the other two canonical backtracking templates) live
 in [`17. recursion/`](../17.%20recursion/) since that folder pairs with the
 recursion fundamentals.
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 18. Backtracking Algorithm](../../DSA-Java-Revision-Guide.md#18-backtracking-algorithm)

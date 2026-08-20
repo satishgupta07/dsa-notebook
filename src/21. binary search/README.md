@@ -39,3 +39,7 @@ while (lo < hi) {
 | 1 | Search in Rotated Sorted Array | LC 33 | Medium | [Q01_SearchInRotatedSortedArray.java](Q01_SearchInRotatedSortedArray.java) |
 | 2 | Find First and Last Position | LC 34 | Medium | [Q02_FindFirstAndLastPosition.java](Q02_FindFirstAndLastPosition.java) |
 | 3 | Find Peak Element | LC 162 | Medium | [Q03_FindPeakElement.java](Q03_FindPeakElement.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 14. Binary Search](../../DSA-Java-Revision-Guide.md#14-binary-search)

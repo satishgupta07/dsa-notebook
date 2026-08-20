@@ -28,3 +28,7 @@ Use for: remove duplicates, move zeros, partition
 | 1 | Two Sum II - Input Array Is Sorted | LC 167 | Medium | [Q01_PairSumSorted.java](Q01_PairSumSorted.java) |
 | 2 | 3Sum | LC 15 | Medium | [Q02_ThreeSum.java](Q02_ThreeSum.java) |
 | 3 | Container With Most Water | LC 11 | Medium | [Q03_ContainerWithMostWater.java](Q03_ContainerWithMostWater.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 1. Arrays](../../DSA-Java-Revision-Guide.md#1-arrays-in-data-structures-and-algorithms) — see the Two Pointer Technique subsection.

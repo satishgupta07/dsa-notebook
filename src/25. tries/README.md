@@ -32,3 +32,7 @@ class Node {
 |---|---|---|---|---|
 | 1 | Implement Trie | LC 208 | Medium | [Q01_Trie.java](Q01_Trie.java) |
 | 2 | Design Add & Search Words (with `.` wildcard) | LC 211 | Medium | [Q02_WordDictionary.java](Q02_WordDictionary.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 8. Trie (Prefix Tree) Data Structure](../../DSA-Java-Revision-Guide.md#8-trie-prefix-tree-data-structure)

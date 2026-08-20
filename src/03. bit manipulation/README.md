@@ -40,3 +40,7 @@ n > 0 && (n & (n - 1)) == 0
 | 2 | Single Number III | LC 260 | Medium | [Q02_SingleNumberIII.java](Q02_SingleNumberIII.java) |
 | 3 | Number of 1 Bits | LC 191 | Easy | [Q03_CountSetBits.java](Q03_CountSetBits.java) |
 | 4 | Power of Two | LC 231 | Easy | [Q04_PowerOfTwo.java](Q04_PowerOfTwo.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 20. Bit Manipulation Techniques](../../DSA-Java-Revision-Guide.md#20-bit-manipulation-techniques)

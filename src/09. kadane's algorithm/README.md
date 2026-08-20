@@ -30,3 +30,7 @@ return maxSum;
 |---|---|---|---|---|
 | 1 | Maximum Subarray | LC 53 | Medium | [Q01_MaximumSubarray.java](Q01_MaximumSubarray.java) |
 | 2 | Maximum Sum Circular Subarray | LC 918 | Medium | [Q02_MaximumCircularSubarray.java](Q02_MaximumCircularSubarray.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 1. Arrays](../../DSA-Java-Revision-Guide.md#1-arrays-in-data-structures-and-algorithms) — see the Kadane's Algorithm subsection.

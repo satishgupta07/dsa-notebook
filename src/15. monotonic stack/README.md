@@ -35,3 +35,7 @@ for (int i = 0; i < n; i++) {
 |---|---|---|---|---|
 | 1 | Next Greater Element (template) | ~LC 496 / 503 | Medium | [Q01_NextGreaterElement.java](Q01_NextGreaterElement.java) |
 | 2 | Trapping Rain Water | LC 42 | Hard | [Q02_TrappingRainWater.java](Q02_TrappingRainWater.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 4. Stack Data Structure](../../DSA-Java-Revision-Guide.md#4-stack-data-structure) — see the Monotonic Stack Pattern subsection.

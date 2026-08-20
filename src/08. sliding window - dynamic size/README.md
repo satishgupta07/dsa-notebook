@@ -31,3 +31,7 @@ for (int right = 0; right < n; right++) {
 |---|---|---|---|---|
 | 1 | Longest Substring Without Repeating Characters | LC 3 | Medium | [Q01_LongestSubstringWithoutRepeating.java](Q01_LongestSubstringWithoutRepeating.java) |
 | 2 | Subarray With Given Sum (non-negative) | ~LC 209 | Easy | [Q02_SubarrayWithGivenSum.java](Q02_SubarrayWithGivenSum.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 1. Arrays](../../DSA-Java-Revision-Guide.md#1-arrays-in-data-structures-and-algorithms) — see the Sliding Window subsection.

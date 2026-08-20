@@ -35,3 +35,8 @@ When greedy fails, the fallback is usually **dynamic programming**.
 | 1 | Jump Game | LC 55 | Medium | [Q01_JumpGame.java](Q01_JumpGame.java) |
 | 2 | Gas Station | LC 134 | Medium | [Q02_GasStation.java](Q02_GasStation.java) |
 | 3 | Non-overlapping Intervals | LC 435 | Medium | [Q03_NonOverlappingIntervals.java](Q03_NonOverlappingIntervals.java) |
+
+## Reference
+
+- [DSA-Java-Revision-Guide.md § 15. Greedy Algorithms](../../DSA-Java-Revision-Guide.md#15-greedy-algorithms)
+- [DSA-Java-Revision-Guide.md § 12. Interval Problems and Algorithms](../../DSA-Java-Revision-Guide.md#12-interval-problems-and-algorithms)

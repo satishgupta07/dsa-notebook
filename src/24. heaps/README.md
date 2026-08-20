@@ -35,3 +35,7 @@ PriorityQueue<int[]>   custom  = new PriorityQueue<>((a, b) -> a[1] - b[1]);
 | 1 | MinHeap (custom implementation) | — | Medium | [Q01_MinHeap.java](Q01_MinHeap.java) |
 | 2 | Kth Largest Element in an Array | LC 215 | Medium | [Q02_KthLargestElement.java](Q02_KthLargestElement.java) |
 | 3 | Top K Frequent Elements | LC 347 | Medium | [Q03_TopKFrequent.java](Q03_TopKFrequent.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 9. Heap and Priority Queue Data Structures](../../DSA-Java-Revision-Guide.md#9-heap-and-priority-queue-data-structures)

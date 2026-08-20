@@ -52,3 +52,7 @@ void backtrack(List<List<Integer>> result, List<Integer> current, ...) {
 | 3 | Pow(x, n) | LC 50 | Medium | [Q03_PowerOfNumber.java](Q03_PowerOfNumber.java) |
 | 4 | Subsets | LC 78 | Medium | [Q04_Subsets.java](Q04_Subsets.java) |
 | 5 | Permutations | LC 46 | Medium | [Q05_Permutations.java](Q05_Permutations.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 16. Recursion in Programming](../../DSA-Java-Revision-Guide.md#16-recursion-in-programming)

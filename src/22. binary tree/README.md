@@ -38,3 +38,7 @@ local `TreeNode.java` so the folder compiles standalone.
 
 Each subfolder ships its own local `TreeNode.java` under a subpackage so
 the folder compiles standalone with `javac`.
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 7. Tree Data Structure](../../DSA-Java-Revision-Guide.md#7-tree-data-structure) — see the Tree Traversal Techniques subsection.

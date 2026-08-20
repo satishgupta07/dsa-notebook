@@ -34,3 +34,7 @@ distinguishes D&C from plain recursion.
 |---|---|---|---|---|
 | 1 | Maximum Subarray (D&C) | LC 53 | Medium | [Q01_MaximumSubarrayDC.java](Q01_MaximumSubarrayDC.java) |
 | 2 | Count Inversions | — | Medium | [Q02_CountInversions.java](Q02_CountInversions.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 16. Recursion in Programming](../../DSA-Java-Revision-Guide.md#16-recursion-in-programming) — the guide doesn't have a dedicated Divide & Conquer chapter; this is the closest fit.

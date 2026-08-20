@@ -21,3 +21,7 @@
 | 3 | String Compression | LC 443 | Medium | [Q03_StringCompression.java](Q03_StringCompression.java) |
 | 4 | Valid Anagram | LC 242 | Easy | [Q04_ValidAnagram.java](Q04_ValidAnagram.java) |
 | 5 | Longest Common Prefix | LC 14 | Easy | [Q05_LongestCommonPrefix.java](Q05_LongestCommonPrefix.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 2. String Algorithms and Techniques](../../DSA-Java-Revision-Guide.md#2-string-algorithms-and-techniques)

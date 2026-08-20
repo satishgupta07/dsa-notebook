@@ -80,3 +80,9 @@ Floyd's triangle, Pascal's triangle, butterfly. Builds nested-loop intuition.
 | # | Algorithm | LeetCode | File |
 |---|---|---|---|
 | 1 | Binary Search | LC 704 | [searching/Q01_BinarySearch.java](searching/Q01_BinarySearch.java) |
+
+## Reference
+
+- [DSA-Java-Revision-Guide.md § 13. Sorting Algorithms](../../DSA-Java-Revision-Guide.md#13-sorting-algorithms)
+- [DSA-Java-Revision-Guide.md § 14. Binary Search](../../DSA-Java-Revision-Guide.md#14-binary-search)
+- [DSA-Java-Revision-Guide.md § 21. Mathematical Algorithms and Concepts](../../DSA-Java-Revision-Guide.md#21-mathematical-algorithms-and-concepts)

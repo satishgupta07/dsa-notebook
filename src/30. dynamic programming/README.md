@@ -54,3 +54,7 @@ A problem is a DP candidate when it has BOTH:
   [`17. recursion/Q02_Fibonacci.java`](../17.%20recursion/Q02_Fibonacci.java).
 - Kadane's (DP for max subarray) lives in
   [`09. kadane's algorithm`](../09.%20kadane's%20algorithm/).
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 17. Dynamic Programming](../../DSA-Java-Revision-Guide.md#17-dynamic-programming)

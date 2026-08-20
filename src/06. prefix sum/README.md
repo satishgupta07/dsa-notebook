@@ -30,3 +30,7 @@ prefix[i][j] = matrix[i-1][j-1] + prefix[i-1][j] + prefix[i][j-1] - prefix[i-1][
 |---|---|---|---|---|
 | 1 | Range Sum Query - Immutable | LC 303 | Easy | [Q01_RangeSumQuery.java](Q01_RangeSumQuery.java) |
 | 2 | Subarray Sum Equals K | LC 560 | Medium | [Q02_SubarraySumEqualsK.java](Q02_SubarraySumEqualsK.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 1. Arrays](../../DSA-Java-Revision-Guide.md#1-arrays-in-data-structures-and-algorithms) — see the Prefix Sum subsection.

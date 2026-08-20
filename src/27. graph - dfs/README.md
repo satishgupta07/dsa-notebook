@@ -41,3 +41,7 @@ void dfs(Node node, Set<Node> visited) {
 |---|---|---|---|---|
 | 1 | Number of Islands (DFS) | LC 200 | Medium | [Q01_NumberOfIslandsDFS.java](Q01_NumberOfIslandsDFS.java) |
 | 2 | Course Schedule (cycle detection) | LC 207 | Medium | [Q02_CourseSchedule.java](Q02_CourseSchedule.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 11. Graph Data Structure and Algorithms](../../DSA-Java-Revision-Guide.md#11-graph-data-structure-and-algorithms)

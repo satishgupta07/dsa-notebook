@@ -46,3 +46,7 @@ return dummy.next;
 | — | ListNode (shared) | — | — | [ListNode.java](ListNode.java) |
 | 1 | Reverse Linked List | LC 206 | Easy | [Q01_ReverseLinkedList.java](Q01_ReverseLinkedList.java) |
 | 2 | Reverse Linked List II | LC 92 | Medium | [Q02_ReverseBetween.java](Q02_ReverseBetween.java) |
+
+## Reference
+
+[DSA-Java-Revision-Guide.md § 3. Linked List Data Structure](../../DSA-Java-Revision-Guide.md#3-linked-list-data-structure)
